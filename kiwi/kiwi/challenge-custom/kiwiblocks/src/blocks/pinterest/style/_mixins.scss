@@ -1,0 +1,221 @@
+@mixin kiwiblocks-pinterest {
+
+    .kiwiblocks--pinterest{
+        color: #494949;
+
+        .kiwiblocks__posts{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .kiwiblocks__entry{
+            padding: 0 15px;
+            margin-bottom: 30px;
+            border-radius: 3px;
+        }
+
+        .kiwiblocks__entry__wrapper{
+            background-color: white;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+        }
+
+        .kiwiblocks__entry__thumbnail_wrapper{
+            padding: 20px;
+            border-bottom: 1px solid #e8e8e8;
+        }
+
+        .kiwiblocks__entry__thumbnail{
+            display: block;
+            margin-bottom: 0;
+        }
+
+        .kiwiblocks__entry__content{
+            padding: 20px;
+            background-color: #FAFAFA;
+        }
+
+        .kiwiblocks__entry__categories{
+            color: #ff7675;
+        }
+
+        .kiwiblocks__entry__meta{
+            color: #494949;
+        }
+
+        .kiwiblocks__entry__title a{
+            color: #191919;
+        }
+
+        .kiwiblocks__entry__excerpt{
+            margin-top: 1.3em;
+        }
+
+    }
+
+}
+
+@mixin kiwiblocks-pinterest-editor-breakpoints {
+    
+    .kiwiblocks--pinterest[data-desktop="1"]{
+        .kiwiblocks__entry{
+            flex-basis: 100%;
+            max-width: 100%;
+        }
+    }
+
+    .kiwiblocks--pinterest[data-desktop="2"]{
+        .kiwiblocks__entry{
+            flex-basis: 50%;
+            max-width: 50%;
+        }
+    }
+    
+    .kiwiblocks--pinterest[data-desktop="3"]{
+        .kiwiblocks__entry{
+            flex-basis: 33.3332%;
+            max-width: 33.3332%;
+        }
+    }
+
+    .kiwiblocks--pinterest[data-desktop="4"]{
+        .kiwiblocks__entry{
+            flex-basis: 25%;
+            max-width: 25%;
+        }
+    }
+
+    .kiwiblocks--pinterest[data-desktop="5"]{
+        .kiwiblocks__entry{
+            flex-basis: 20%;
+            max-width: 20%;
+        }
+    }
+
+}
+
+@mixin kiwiblocks-pinterest-breakpoints {
+    
+    .kiwiblocks--pinterest{
+        .kiwiblocks__entry{
+            flex-basis: 100%;
+            max-width: 100%;
+        }
+    }
+
+    @media all and (min-width: $mobile) {
+        .kiwiblocks--pinterest[data-mobile="1"]{
+            .kiwiblocks__entry{
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+    
+        .kiwiblocks--pinterest[data-mobile="2"]{
+            .kiwiblocks__entry{
+                flex-basis: 50%;
+                max-width: 50%;
+            }
+        }
+        
+        .kiwiblocks--pinterest[data-mobile="3"]{
+            .kiwiblocks__entry{
+                flex-basis: 33.3332%;
+                max-width: 33.3332%;
+            }
+        }
+    
+        .kiwiblocks--pinterest[data-mobile="4"]{
+            .kiwiblocks__entry{
+                flex-basis: 25%;
+                max-width: 25%;
+            }
+        }
+    
+        .kiwiblocks--pinterest[data-mobile="5"]{
+            .kiwiblocks__entry{
+                flex-basis: 20%;
+                max-width: 20%;
+            }
+        }
+    
+    }
+
+    @media all and (min-width: $tablet) {
+        .kiwiblocks--pinterest[data-tablet="1"]{
+            .kiwiblocks__entry{
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+    
+        .kiwiblocks--pinterest[data-tablet="2"]{
+            .kiwiblocks__entry{
+                flex-basis: 50%;
+                max-width: 50%;
+            }
+        }
+        
+        .kiwiblocks--pinterest[data-tablet="3"]{
+            .kiwiblocks__entry{
+                flex-basis: 33.3332%;
+                max-width: 33.3332%;
+            }
+        }
+    
+        .kiwiblocks--pinterest[data-tablet="4"]{
+            .kiwiblocks__entry{
+                flex-basis: 25%;
+                max-width: 25%;
+            }
+        }
+    
+        .kiwiblocks--pinterest[data-tablet="5"]{
+            .kiwiblocks__entry{
+                flex-basis: 20%;
+                max-width: 20%;
+            }
+        }
+
+    }
+
+    @media all and (min-width: $desktop) {
+        .kiwiblocks--pinterest[data-desktop="1"]{
+            .kiwiblocks__entry{
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+    
+        .kiwiblocks--pinterest[data-desktop="2"]{
+            .kiwiblocks__entry{
+                flex-basis: 50%;
+                max-width: 50%;
+            }
+        }
+        
+        .kiwiblocks--pinterest[data-desktop="3"]{
+            .kiwiblocks__entry{
+                flex-basis: 33.3332%;
+                max-width: 33.3332%;
+            }
+        }
+    
+        .kiwiblocks--pinterest[data-desktop="4"]{
+            .kiwiblocks__entry{
+                flex-basis: 25%;
+                max-width: 25%;
+            }
+        }
+    
+        .kiwiblocks--pinterest[data-desktop="5"]{
+            .kiwiblocks__entry{
+                flex-basis: 20%;
+                max-width: 20%;
+            }
+        }
+        
+    }
+
+}
+

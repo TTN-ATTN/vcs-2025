@@ -1,0 +1,166 @@
+@mixin kiwiblocks-tos1 {
+
+    .kiwiblocks--tos1{
+        font-size: 16px;
+        color: #494949;
+        
+        .kiwiblocks__posts{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        
+        .kiwiblocks__entry{
+            display: flex;
+            padding: 0 15px;
+            flex-basis: 100%;
+            max-width: 100%;
+        }
+
+        .kiwiblocks__entry__thumbnail{
+            display: block;
+            margin-bottom: 1em;
+            flex-basis: 100%;
+            max-width: 100%;
+        }
+
+        .kiwiblocks__entry__content{
+            flex-basis: 100%;
+            max-width: 100%;
+            padding: 0 15px;
+        }
+
+        .kiwiblocks__two,        
+        .kiwiblocks__others{
+            display: flex;
+            flex-wrap: wrap;
+            border: 1px solid #cccccc;
+        }
+
+        .kiwiblocks__two{
+            .kiwiblocks__entry{
+                display: block;
+                padding: 15px;
+            }
+        }
+
+        .kiwiblocks__others{
+            border-top: 0;
+            border-bottom: 0;
+
+            .kiwiblocks__entry{
+                font-size: 0.9em;
+                border-bottom: 1px solid #cccccc;
+                margin-bottom: 0;
+                padding: 15px 0 15px 15px;   
+            }
+
+            .kiwiblocks__entry__thumbnail{
+                flex: 1;
+            }
+    
+            .kiwiblocks__entry__content{
+                flex: 2;
+            }
+            
+            .kiwiblocks__entry__categories,
+            .kiwiblocks__entry__readmore,            
+            .kiwiblocks__entry__author,            
+            .kiwiblocks__entry__excerpt{
+                display: none;
+            }
+
+        }
+
+        .kiwiblocks__pagination{
+            border: 1px solid #cccccc;
+        }
+
+        .kiwiblocks__pagination.__pos_bottom{
+            border-top: 0;
+        }
+
+        .kiwiblocks__pagination.__pos_top{
+            border-bottom: 0;
+        }
+    }
+
+}
+
+@mixin kiwiblocks-tos1-editor-breakpoints {
+
+    .kiwiblocks--tos1[data-desktop="2"]{
+        .kiwiblocks__two{
+            .kiwiblocks__entry{
+                flex-basis: 50%;
+                max-width: 50%;
+            }
+        }
+
+        .kiwiblocks__others{
+            .kiwiblocks__entry{
+                flex-basis: 50%;
+                max-width: 50%;
+            }
+        }
+    }
+
+}
+
+@mixin kiwiblocks-tos1-breakpoints {
+
+    @media all and (min-width: $mobile) {
+        .kiwiblocks--tos1[data-mobile="2"]{
+            .kiwiblocks__two{
+                .kiwiblocks__entry{
+                    flex-basis: 50%;
+                    max-width: 50%;
+                }
+            }
+    
+            .kiwiblocks__others{
+                .kiwiblocks__entry{
+                    flex-basis: 50%;
+                    max-width: 50%;
+                }
+            }
+        }
+    }
+
+    @media all and (min-width: $tablet) {
+        .kiwiblocks--tos1[data-tablet="2"]{
+            .kiwiblocks__two{
+                .kiwiblocks__entry{
+                    flex-basis: 50%;
+                    max-width: 50%;
+                }
+            }
+    
+            .kiwiblocks__others{
+                .kiwiblocks__entry{
+                    flex-basis: 50%;
+                    max-width: 50%;
+                }
+            }
+        }
+    }
+
+    @media all and (min-width: $desktop) {
+        .kiwiblocks--tos1[data-desktop="2"]{
+            .kiwiblocks__two{
+                .kiwiblocks__entry{
+                    flex-basis: 50%;
+                    max-width: 50%;
+                }
+            }
+    
+            .kiwiblocks__others{
+                .kiwiblocks__entry{
+                    flex-basis: 50%;
+                    max-width: 50%;
+                }
+            }
+        }
+    }
+
+}
+

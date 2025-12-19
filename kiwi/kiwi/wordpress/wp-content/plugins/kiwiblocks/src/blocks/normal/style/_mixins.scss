@@ -1,0 +1,189 @@
+@mixin kiwiblocks-normal {
+
+    .kiwiblocks--normal{
+        color: #494949;
+
+        .kiwiblocks__posts{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        
+        .kiwiblocks__entry{
+            padding: 0 15px;
+            margin-bottom: 30px;
+        }
+
+        .kiwiblocks__entry__thumbnail{
+            margin-bottom: 1em;
+            display: block;
+        }
+
+    }
+
+}
+
+@mixin kiwiblocks-normal-editor-breakpoints {
+    
+    .kiwiblocks--normal[data-desktop="1"]{
+        .kiwiblocks__entry{
+            flex-basis: 100%;
+            max-width: 100%;
+        }
+    }
+
+    .kiwiblocks--normal[data-desktop="2"]{
+        .kiwiblocks__entry{
+            flex-basis: 50%;
+            max-width: 50%;
+        }
+    }
+    
+    .kiwiblocks--normal[data-desktop="3"]{
+        .kiwiblocks__entry{
+            flex-basis: 33.3332%;
+            max-width: 33.3332%;
+        }
+    }
+
+    .kiwiblocks--normal[data-desktop="4"]{
+        .kiwiblocks__entry{
+            flex-basis: 25%;
+            max-width: 25%;
+        }
+    }
+
+    .kiwiblocks--normal[data-desktop="5"]{
+        .kiwiblocks__entry{
+            flex-basis: 20%;
+            max-width: 20%;
+        }
+    }
+
+}
+
+@mixin kiwiblocks-normal-breakpoints {
+    
+    .kiwiblocks--normal{
+        .kiwiblocks__entry{
+            flex-basis: 100%;
+            max-width: 100%;
+        }
+    }
+
+    @media all and (min-width: $mobile) {
+        .kiwiblocks--normal[data-mobile="1"]{
+            .kiwiblocks__entry{
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+    
+        .kiwiblocks--normal[data-mobile="2"]{
+            .kiwiblocks__entry{
+                flex-basis: 50%;
+                max-width: 50%;
+            }
+        }
+        
+        .kiwiblocks--normal[data-mobile="3"]{
+            .kiwiblocks__entry{
+                flex-basis: 33.3332%;
+                max-width: 33.3332%;
+            }
+        }
+    
+        .kiwiblocks--normal[data-mobile="4"]{
+            .kiwiblocks__entry{
+                flex-basis: 25%;
+                max-width: 25%;
+            }
+        }
+    
+        .kiwiblocks--normal[data-mobile="5"]{
+            .kiwiblocks__entry{
+                flex-basis: 20%;
+                max-width: 20%;
+            }
+        }
+    
+    }
+
+    @media all and (min-width: $tablet) {
+        .kiwiblocks--normal[data-tablet="1"]{
+            .kiwiblocks__entry{
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+    
+        .kiwiblocks--normal[data-tablet="2"]{
+            .kiwiblocks__entry{
+                flex-basis: 50%;
+                max-width: 50%;
+            }
+        }
+        
+        .kiwiblocks--normal[data-tablet="3"]{
+            .kiwiblocks__entry{
+                flex-basis: 33.3332%;
+                max-width: 33.3332%;
+            }
+        }
+    
+        .kiwiblocks--normal[data-tablet="4"]{
+            .kiwiblocks__entry{
+                flex-basis: 25%;
+                max-width: 25%;
+            }
+        }
+    
+        .kiwiblocks--normal[data-tablet="5"]{
+            .kiwiblocks__entry{
+                flex-basis: 20%;
+                max-width: 20%;
+            }
+        }
+
+    }
+
+    @media all and (min-width: $desktop) {
+        .kiwiblocks--normal[data-desktop="1"]{
+            .kiwiblocks__entry{
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+    
+        .kiwiblocks--normal[data-desktop="2"]{
+            .kiwiblocks__entry{
+                flex-basis: 50%;
+                max-width: 50%;
+            }
+        }
+        
+        .kiwiblocks--normal[data-desktop="3"]{
+            .kiwiblocks__entry{
+                flex-basis: 33.3332%;
+                max-width: 33.3332%;
+            }
+        }
+    
+        .kiwiblocks--normal[data-desktop="4"]{
+            .kiwiblocks__entry{
+                flex-basis: 25%;
+                max-width: 25%;
+            }
+        }
+    
+        .kiwiblocks--normal[data-desktop="5"]{
+            .kiwiblocks__entry{
+                flex-basis: 20%;
+                max-width: 20%;
+            }
+        }
+        
+    }
+
+}
+

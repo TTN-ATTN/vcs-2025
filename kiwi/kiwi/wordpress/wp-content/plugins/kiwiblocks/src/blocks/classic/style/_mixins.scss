@@ -1,0 +1,60 @@
+@mixin kiwiblocks-classic {
+
+    .kiwiblocks--classic{
+        display: block;
+        color: #494949;
+
+        .kiwiblocks__posts{
+            display: block;
+        }
+
+        .kiwiblocks__entry{
+            display: flex;
+            padding: 0 0 30px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #f1f1f1;
+
+            &:last-child{
+                border-bottom: 0;
+            }
+        }
+
+        .kiwiblocks__entry__thumbnail{
+            flex: 1;
+        }
+
+        .kiwiblocks__entry__content{
+            flex: 2;
+            padding: 0 1.5em;
+        }
+
+    }
+
+}
+
+@mixin kiwiblocks-classic-breakpoits {
+    
+    @media all and (max-width: $mobile) {
+        
+        .kiwiblocks--classic{
+            
+            .kiwiblocks__entry{
+                flex-wrap: wrap;
+            }
+
+            .kiwiblocks__entry__content,            
+            .kiwiblocks__entry__thumbnail{
+                flex: 0 1 auto;
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+            
+            .kiwiblocks__entry__content{
+                padding-left: 0;
+                padding-right: 0;
+                padding-top: 20px;
+            }            
+        }
+        
+    }
+}

@@ -1,0 +1,147 @@
+@mixin kiwiblocks-masonry {
+
+    .kiwiblocks--masonry{
+        color: #494949;
+
+        .kiwiblocks__posts{
+            position: relative;
+        }
+
+        .kiwiblocks__entry{
+            position: relative;
+            display: block; /** fixes column-count height issue **/
+            width: 100%; /** fixes column-count height issue **/
+            padding: 0; /** fixes column-count height issue **/
+            margin-bottom: 30px;
+            break-inside: avoid-column;
+            overflow: hidden; /** fixes button issue goes right/left **/
+        }
+
+        .kiwiblocks__entry__thumbnail{
+            margin-bottom: 1em;
+            display: block;
+
+            img{
+                display: block;
+            }
+        }
+
+    }
+
+}
+
+@mixin kiwiblocks-masonry-editor-breakpoints {
+
+    .kiwiblocks--masonry[data-desktop="1"] .kiwiblocks__posts{
+        column-gap: unset;
+        column-count: 1;
+    }
+
+    .kiwiblocks--masonry[data-desktop="2"] .kiwiblocks__posts{
+        column-count: 2;
+    }
+    
+    .kiwiblocks--masonry[data-desktop="3"] .kiwiblocks__posts{
+        column-count: 3;
+    }
+
+    .kiwiblocks--masonry[data-desktop="4"] .kiwiblocks__posts{
+        column-count: 4;
+    }
+
+    .kiwiblocks--masonry[data-desktop="5"] .kiwiblocks__posts{
+        column-count: 5;
+    }
+
+}
+
+@mixin kiwiblocks-masonry-breakpoints {
+
+    @media all and (min-width: $mobile) {
+
+        .kiwiblocks--masonry[data-mobile="1"] .kiwiblocks__posts{
+            column-gap: unset;
+            column-count: 1;
+        }
+
+        .kiwiblocks--masonry[data-mobile="2"] .kiwiblocks__posts{
+            column-count: 2;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+        
+        .kiwiblocks--masonry[data-mobile="3"] .kiwiblocks__posts{
+            column-count: 3;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+    
+        .kiwiblocks--masonry[data-mobile="4"] .kiwiblocks__posts{
+            column-count: 4;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+    
+        .kiwiblocks--masonry[data-mobile="5"] .kiwiblocks__posts{
+            column-count: 5;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+    
+    }
+
+    @media all and (min-width: $tablet) {
+
+        .kiwiblocks--masonry[data-tablet="1"] .kiwiblocks__posts{
+            column-gap: unset;
+            column-count: 1;
+        }
+
+        .kiwiblocks--masonry[data-tablet="2"] .kiwiblocks__posts{
+            column-count: 2;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+        
+        .kiwiblocks--masonry[data-tablet="3"] .kiwiblocks__posts{
+            column-count: 3;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+    
+        .kiwiblocks--masonry[data-tablet="4"] .kiwiblocks__posts{
+            column-count: 4;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+    
+        .kiwiblocks--masonry[data-tablet="5"] .kiwiblocks__posts{
+            column-count: 5;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+
+    }
+
+    @media all and (min-width: $desktop) {
+
+        .kiwiblocks--masonry[data-desktop="1"] .kiwiblocks__posts{
+            column-gap: unset;
+            column-count: 1;
+        }
+
+        .kiwiblocks--masonry[data-desktop="2"] .kiwiblocks__posts{
+            column-count: 2;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+        
+        .kiwiblocks--masonry[data-desktop="3"] .kiwiblocks__posts{
+            column-count: 3;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+    
+        .kiwiblocks--masonry[data-desktop="4"] .kiwiblocks__posts{
+            column-count: 4;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+        
+        .kiwiblocks--masonry[data-desktop="5"] .kiwiblocks__posts{
+            column-count: 5;
+            column-gap: 30px; /** fixes column-count height issue **/
+        }
+        
+    }
+
+}
